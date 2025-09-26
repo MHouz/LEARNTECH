@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnTech - Page d'accueil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+*{color:#f8f9fb}
+input, select, textarea {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    margin-bottom: 1rem;
+    border: 1.5px solid #222;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #222;
+    color: #f8f9fb;
+    transition: border-color 0.3s, background 0.3s;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: cornflowerblue;
+    background: #333;
+    outline: none;
+}
+button {
+    background: cornflowerblue;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.8rem 0;
+    font-size: 1.1rem;
+    font-family: "Orbitron", sans-serif;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(96,139,224,0.10);
+    transition: background 0.3s, transform 0.2s;
+    width: 100%;
+}
+button:hover {
+    background: #608be0;
+    color: #fff;
+    transform: scale(1.05);
+}
+footer{margin-top: 6rem;}
+
+</style>
+<body>
+    <header>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="signup.html">inscription</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inscription" style="background:#333; color:#f8f9fb; border-radius:16px; box-shadow:0 8px 32px rgba(34,34,34,0.18); max-width:500px; margin:3rem auto; padding:2.5rem 1.5rem;">
+    <h2>Inscription à LearnTech</h1>
+    <form action="#" method="POST">
+        <label for="name">Nom complet :</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Adresse e-mail :</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" name="password" required><br><br>
+        
+        <label for="user-type">Type d'utilisateur :</label>
+        <select id="user-type" name="user-type" required>
+            <option value="learner">Apprenant</option>
+            <option value="teacher">Enseignant</option>
+        </select><br><br>
+        
+        <button type="submit" onclick="inpute()">S'inscrire</button>
+    </form>
+</section>
+
+
+    <footer>
+        <p>&copy; 2025 LearnTech. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
+ <script src="script.js"></script>
